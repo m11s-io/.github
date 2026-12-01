@@ -26,6 +26,11 @@
       "minimumReleaseAge": "14 days"
     },
     {
+      "description": "Our own images and packages pass CI before publishing; skip the cooldown",
+      "matchPackageNames": ["m11s/**", "@m11s-io/**", "m11s-io/**"],
+      "minimumReleaseAge": "0 days"
+    },
+    {
       "description": "Lock refreshes enforce release age in the package manager",
       "matchUpdateTypes": [
         "lockFileMaintenance"
