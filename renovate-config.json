@@ -6,6 +6,7 @@
   "minimumReleaseAge": "14 days",
   "minimumReleaseAgeBehaviour": "timestamp-required",
   "internalChecksFilter": "strict",
+  "prHourlyLimit": 0,
   "vulnerabilityAlerts": {
     "enabled": true,
     "minimumReleaseAge": "0 days",
